@@ -34,6 +34,6 @@ These areas help a visitor find the work. A link to a proposal does not mean the
 
 ### Taking part
 
-Participation is open, voluntary and free. Most projects start with a pull request that adds a crosswalk for their own system. You can also [propose an experiment between two systems, ask another project to rerun your check, or propose a term](https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/new/choose). Being listed or contributing does not enroll a project in shared governance, which needs the project's own explicit opt-in.
+Participation is open, voluntary and free. Most projects start with a pull request that adds a crosswalk for their own system. Questions, ideas and the search for collaborators go to [Discussions](https://github.com/orgs/NOSAI-Federation/discussions). A term proposal, a crosswalk correction or a planned experiment between two systems has an [issue form](https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/new/choose) in the vocabulary repository. Being listed or contributing does not enroll a project in shared governance, which needs the project's own explicit opt-in.
 
 There is no required common runtime, identity provider, blockchain or central protocol. Projects connect at clear boundaries and keep their own architecture.
