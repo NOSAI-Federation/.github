@@ -22,8 +22,9 @@ These areas help a visitor find the work. A link to a proposal does not mean the
 
 | | |
 |---|---|
-| [agent-governance-vocabulary](https://github.com/NOSAI-Federation/agent-governance-vocabulary) | Shared terms for agent governance, and a crosswalk for each project that maps its own records onto them. |
+| [agent-governance-vocabulary](https://github.com/NOSAI-Federation/agent-governance-vocabulary) | Shared terms for agent governance, and the crosswalks that map systems onto them. |
 | [Crosswalk matrix](https://nosai-federation.github.io/agent-governance-vocabulary/) | The crosswalks that declare signal types against the shared signal types, rebuilt on each change. |
+| [Discussions](https://github.com/orgs/NOSAI-Federation/discussions) | Questions, proposals and finding people to work with, in the [community](https://github.com/NOSAI-Federation/community) repository. |
 
 ### How decisions are made
 
