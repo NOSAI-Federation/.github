@@ -4,14 +4,26 @@
 
 AI infrastructure should be common, vendor-neutral by design and independently verifiable, so that no captured or compromised system can define truth for everyone.
 
-The federation is a shared home for independent open-source projects that build this infrastructure. Each project keeps its own code, roadmap, license and business. Only the shared work is decided together, in public.
+The federation is a shared home for independent open-source projects that build this infrastructure. Their work covers how an AI agent is identified, how it receives limited authority, how that authority is delegated and revoked, and how its actions leave evidence that someone else can verify. Each project keeps its own code, roadmap, license and business. Only the shared work is decided together, in public.
+
+### What the projects work on
+
+| Area | Where to start |
+|---|---|
+| Agent identity, delegated authority and revocation | [Authority lifecycle concepts](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/vocabulary-lifecycle.yaml), incubating and descriptive |
+| Receipts and verifiable evidence | [Crosswalk matrix](https://nosai-federation.github.io/agent-governance-vocabulary/), which compares the crosswalks that declare signal types against the shared signal types |
+| Agentic commerce, payments and refunds | [Settlement verbs](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/vocabulary-settlement.yaml), incubating, and the [refund approval workflow proposal](https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/193) |
+| Physical AI and robotics | The [SINT crosswalk](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/crosswalk/sint.yaml) and the [entity continuity proposal for embodied AI](https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/8) |
+| Interoperability between independent systems | The [federation proposal](https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177) and the [open issues](https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues) |
+
+These areas help a visitor find the work. A link to a proposal does not mean the federation adopted it.
 
 ### Repositories
 
 | | |
 |---|---|
 | [agent-governance-vocabulary](https://github.com/NOSAI-Federation/agent-governance-vocabulary) | Shared terms for agent governance, and a crosswalk for each project that maps its own records onto them. |
-| [Crosswalk matrix](https://nosai-federation.github.io/agent-governance-vocabulary/) | Every crosswalk against every term, rebuilt on each change. |
+| [Crosswalk matrix](https://nosai-federation.github.io/agent-governance-vocabulary/) | The crosswalks that declare signal types against the shared signal types, rebuilt on each change. |
 
 ### How decisions are made
 
@@ -21,4 +33,6 @@ The federation is a shared home for independent open-source projects that build 
 
 ### Taking part
 
-Participation is open, voluntary and free. Most projects start with a pull request that adds a crosswalk for their own system. Being listed or contributing does not enroll a project in shared governance, which needs the project's own explicit opt-in.
+Participation is open, voluntary and free. Most projects start with a pull request that adds a crosswalk for their own system. You can also [propose an experiment between two systems, ask another project to rerun your check, or propose a term](https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/new/choose). Being listed or contributing does not enroll a project in shared governance, which needs the project's own explicit opt-in.
+
+There is no required common runtime, identity provider, blockchain or central protocol. Projects connect at clear boundaries and keep their own architecture.
